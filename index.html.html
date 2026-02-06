@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | 묘한 갤러리</title>
+
+  <!-- ✅ CSS 파일명: style.css -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- (선택) 키보드 접근성: 작업 섹션 바로가기 -->
+  <a class="skip-link" href="#work">작업으로 바로가기</a>
+
+  <div id="top"></div>
+
+  <!-- ✅ BACKGROUND VIDEO -->
+  <div class="video-background" aria-hidden="true">
+  <video
+    id="bgVideo"
+    autoplay
+    muted
+    playsinline
+    preload="auto"
+  ></video>
+</div>
+
+
+  <!-- ✅ HEADER -->
+  <header class="ui-layer">
+    <div class="profile">
+      <a href="#top" aria-label="맨 위로 이동">KIM SU HYEON</a>
+    </div>
+
+    <nav class="nav-menu" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="#work">WORK</a></li>
+        <li><a href="#guide">GUIDE</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ✅ HOME -->
+  <section id="home" class="section">
+    <!-- SEO/구조용 h1(화면에는 숨김) -->
+    <h1 class="visually-hidden">KIM SU HYEON Portfolio</h1>
+    <h2 class="hero-text">cute things can feel strange too</h2>
+  </section>
+
+  <!-- ✅ WORK -->
+  <section id="work" class="section">
+    <h2 class="section-title">Selected<br />works</h2>
+
+    <div class="work-grid">
+      <!-- Project 01 (video thumb) -->
+      <a class="work-item" href="#top" aria-label="MOTION GRAPHICS">
+        <div class="work-thumb video-thumb">
+          <!-- ✅ (주의) 여기 영상 파일이 있으면 파일명 맞춰줘야 함.
+               네가 원래 썼던 ./이슈썸.mp4 대신, 실제 파일이 없다면 girl.mp4로 대체 -->
+          <video
+            src="./girl.mp4"
+            autoplay
+            loop
+            muted
+            playsinline
+            preload="metadata"
+          ></video>
+        </div>
+
+        <h3>MOTION GRAPHICS</h3>
+        <p class="caption-line">가벼운 감정도, 끝까지 완성합니다.</p>
+      </a>
+
+      <!-- Project 02 (branding slider) -->
+      <a class="work-item" href="#top" aria-label="BRANDING">
+        <div class="work-thumb branding-slider">
+          <!-- ✅ 파일명: 1.jpg / 3.png / 4.png -->
+          <img src="./1.jpg" class="branding-image active" alt="Branding image 1" loading="lazy" />
+          <img src="./3.png" class="branding-image" alt="Branding image 2" loading="lazy" />
+          <img src="./4.png" class="branding-image" alt="Branding image 3" loading="lazy" />
+        </div>
+
+        <h3>BRANDING</h3>
+        <p class="caption-line">브랜드의 기준을 시각적으로 정리했습니다.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ✅ BRAND GUIDE -->
+  <section id="guide" class="section">
+    <h2 class="section-title">Brand<br/>Guide</h2>
+    <p class="section-sub">브랜드와 콘텐츠를 구조로 정리합니다.</p>
+
+    <div class="guide-grid">
+
+      <!-- ONDA -->
+      <article class="guide-card">
+        <!-- ✅ PDF 파일명: onda.pdf -->
+        <a class="guide-preview" href="./onda.pdf" target="_blank" rel="noopener"
+           aria-label="ONDA Brand Identity Guide PDF 열기">
+          <!-- ✅ 썸네일 파일명: onda-image.png -->
+          <img class="guide-img" src="./onda-image.png" alt="ONDA Brand Guide 썸네일" />
+          <div class="guide-badge">PDF</div>
+
+          <div class="guide-preview-text">
+            <div class="guide-title">ONDA</div>
+            <div class="guide-sub">Brand Identity Guide</div>
+          </div>
+        </a>
+
+        <div class="guide-meta">
+          <div class="guide-meta-left">
+            <h3>ONDA Brand Identity Guide</h3>
+            <p>
+              브랜드의 성격과 방향을 시각 요소와 규칙으로 정리한 아이덴티티 가이드입니다.
+              색, 형태, 톤을 하나의 시스템으로 설계했습니다.
+            </p>
+          </div>
+
+          <div class="guide-actions">
+            <a class="btn" href="./onda.pdf" target="_blank" rel="noopener">PDF 열기</a>
+            <a class="btn btn-ghost" href="./onda.pdf" download>다운로드</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ISSUE -->
+      <article class="guide-card">
+        <!-- ✅ PDF 파일명: issue.pdf -->
+        <a class="guide-preview" href="./issue.pdf" target="_blank" rel="noopener"
+           aria-label="ISSUE YouTube Content Planning PDF 열기">
+          <!-- ✅ 썸네일 파일명: jet-thumb.jpg -->
+          <img class="guide-img" src="./jet-thumb.jpg" alt="ISSUE 영상 기획안 썸네일" />
+          <div class="guide-badge">PDF</div>
+
+          <div class="guide-preview-text">
+            <div class="guide-title">ISSUE</div>
+            <div class="guide-sub">YouTube Content Planning</div>
+          </div>
+        </a>
+
+        <div class="guide-meta">
+          <div class="guide-meta-left">
+            <h3>ISSUE YouTube Content Planning Guide</h3>
+            <p>
+              유튜브에 업로드될 영상 콘텐츠를 메시지와 흐름 중심으로 기획한 콘텐츠 설계 문서입니다.
+              하나의 영상이 전달하는 이야기를 구조로 정리했습니다.
+            </p>
+          </div>
+
+          <div class="guide-actions">
+            <a class="btn" href="./issue.pdf" target="_blank" rel="noopener">PDF 열기</a>
+            <a class="btn btn-ghost" href="./issue.pdf" download>다운로드</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ✅ ABOUT -->
+  <section id="about" class="section">
+    <h2 class="section-title">ABOUT</h2>
+    <p class="about-text">
+      단순함 속에 숨은 묘한 감정을 기록합니다.<br />
+      시각적인 귀여움 너머의 이야기를 만드는 디자이너입니다.
+    </p>
+  </section>
+
+  <!-- ✅ CONTACT -->
+  <section id="contact" class="section">
+    <h2 class="section-title">CONTACT</h2>
+    <div class="contact-content">
+      <p>Email: <a href="mailto:suuuuuu_hy@naver.com">suuuuuu_hy@naver.com</a></p>
+      <p>Instagram: <a href="https://instagram.com/im_ss_u" target="_blank" rel="noopener">@im_ss_u</a></p>
+      <p>Kakao: Suuuuuu_hy</p>
+    </div>
+  </section>
+
+  <!-- ✅ 커스텀 커서 -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ✅ JS 파일명: script.js -->
+  <script src="./script.js"></script>
+</body>
+</html>
